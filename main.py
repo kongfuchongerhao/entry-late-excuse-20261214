@@ -1,4 +1,8 @@
-"""One-line excuse for being late."""
+"""One-line excuse for being late.
+
+Rebuilt identically on the fleet manager machine for submission; the original
+build session ran on a teammate machine and is declared as a bundle gap.
+"""
 
 import os
 
